@@ -1,6 +1,6 @@
 {
   "name": "free-web-search",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Free web search in your terminal — keyless multi-engine search with automatic fallback across 25 engines",
   "type": "module",
   "license": "MIT",
@@ -30,7 +30,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "free-search-core": "^0.1.5"
+    "free-search-core": "^0.2.0"
   },
   "repository": {
     "type": "git",

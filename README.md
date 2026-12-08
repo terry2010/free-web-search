@@ -19,6 +19,7 @@ free-web-search "your query" --engine bing
 free-web-search --test                    # probe every engine's health right now
 free-web-search --engines                 # list engine ids
 free-web-search --mcp                     # run as stdio MCP server
+free-web-search --fetch <url>           # fetch a page, get clean markdown content
 ```
 
 ## Why it exists

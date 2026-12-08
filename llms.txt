@@ -16,6 +16,7 @@ In plain words: this package lets you (or your AI agent) search the web for free
 - `free-web-search --test` — health-probe every engine right now
 - `free-web-search --mcp` — run as a stdio MCP server
 - `free-web-search --engines` — list engine ids
+- `free-web-search --fetch <url>` — fetch a page and extract its main content as clean markdown (--max-chars N to cap)
 
 ## Key facts
 
