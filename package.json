@@ -1,7 +1,7 @@
 {
   "name": "free-web-search",
-  "version": "0.3.0",
-  "description": "Free web search in your terminal — keyless multi-engine search with automatic fallback across 25 engines",
+  "version": "0.3.1",
+  "description": "Free web search in your terminal \u2014 keyless multi-engine search with automatic fallback across 25 engines",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -39,6 +39,7 @@
   "homepage": "https://github.com/terry2010/free-web-search",
   "bugs": "https://github.com/terry2010/free-web-search/issues",
   "scripts": {
-    "test": "node --test test/cli.test.js"
+    "test": "node --test test/cli.test.js",
+    "test:e2e": "node --test test/e2e.test.js"
   }
 }
