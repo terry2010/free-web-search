@@ -1,6 +1,6 @@
 {
   "name": "free-web-search",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "Free web search in your terminal — keyless multi-engine search with automatic fallback across 25 engines",
   "type": "module",
   "license": "MIT",
@@ -8,17 +8,22 @@
     "free-web-search": "./bin/free-web-search.js"
   },
   "keywords": [
-    "web-search",
-    "search-engine",
+    "ai-agent",
+    "claude-code",
+    "cli",
+    "cline",
+    "codex",
+    "coding-agent",
+    "copilot",
+    "cursor",
     "keyless",
-    "no-api-key",
-    "multi-engine",
+    "llm",
     "mcp",
     "mcp-server",
-    "cli",
-    "ai-agent",
-    "llm",
-    "coding-agent"
+    "multi-engine",
+    "no-api-key",
+    "search-engine",
+    "web-search"
   ],
   "files": [
     "bin/",

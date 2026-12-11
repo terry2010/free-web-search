@@ -1,5 +1,11 @@
 # free-web-search
 
+[![npm](https://img.shields.io/npm/v/free-web-search)](https://www.npmjs.com/package/free-web-search)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![engines](https://img.shields.io/badge/keyless%20engines-25-blue)](https://github.com/terry2010/free-search-core)
+[![llms.txt](https://img.shields.io/badge/llms.txt-agent--readable-purple)](llms.txt)
+
+
 Free web search in your terminal — keyless multi-engine search with automatic fallback across 25 engines.
 
 Part of the [free-search](https://github.com/terry2010/free-search) family — the same keyless multi-engine engine chain, packaged under this name.
