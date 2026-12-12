@@ -1,6 +1,6 @@
 {
   "name": "free-web-search",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "description": "Free web search in your terminal — keyless multi-engine search with automatic fallback across 25 engines",
   "type": "module",
   "license": "MIT",
@@ -23,13 +23,23 @@
     "multi-engine",
     "no-api-key",
     "search-engine",
-    "web-search"
+    "web-search",
+    "nodejs",
+    "javascript",
+    "grok",
+    "junie",
+    "kilo",
+    "opencode",
+    "pi",
+    "tavily-alternative",
+    "vibe"
   ],
   "files": [
     "bin/",
     "LICENSE",
     "README.md",
-    "llms.txt"
+    "llms.txt",
+    "llms-install.md"
   ],
   "engines": {
     "node": ">=20"
@@ -41,7 +51,7 @@
     "type": "git",
     "url": "git+https://github.com/terry2010/free-web-search.git"
   },
-  "homepage": "https://github.com/terry2010/free-web-search",
+  "homepage": "https://www.npmjs.com/package/free-web-search",
   "bugs": "https://github.com/terry2010/free-web-search/issues",
   "scripts": {
     "test": "node --test test/cli.test.js",
